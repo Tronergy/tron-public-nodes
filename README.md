@@ -5,42 +5,42 @@
 Free TRON mainnet and testnet addresses that need no API key, asked by a script every hour: do they answer, how old is their newest block, and can they simulate a USDT (TRC-20) transfer. The second part shows what the network charges now and if a vote is open that would change it.
 
 <!-- nodes:start -->
-Checked 2026-12-31 00:04 UTC.
+Checked 2026-12-31 00:08 UTC.
 
 ### Mainnet, TRON HTTP API (`/wallet/...`, for TronWeb and tronpy)
 
 | Address | Operator | State | Seconds behind | Simulates a USDT transfer | `estimateenergy` | From a browser | Limit without a key | Good checks, 7 days |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `https://api.trongrid.io` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 3 | yes | no | yes | 300 Credits a second | 1 of 1 |
-| `https://tron-rpc.publicnode.com` | [PublicNode](https://tron.publicnode.com/) | ok | 3 | yes | no | yes | not stated | 1 of 1 |
-| `https://tron.api.pocket.network` | [Pocket Network](https://api.pocket.network) | ok | 3 | no | no | yes | not stated | 1 of 1 |
-| `https://tron-mainnet.gateway.tatum.io` | [Tatum](https://chainlist.org/chain/728126428) | ok | 3 | yes | yes | yes | 5 requests a minute | 1 of 1 |
-| `https://api.zan.top/tron-mainnet` | ZAN | ok | 3 | yes | yes | yes | not stated | 1 of 1 |
-| `https://api.tronstack.io` | TronStack | ok | 0 | yes | no | yes | not stated | 1 of 1 |
+| `https://api.trongrid.io` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 1 | yes | no | yes | 300 Credits a second | 2 of 2 |
+| `https://tron-rpc.publicnode.com` | [PublicNode](https://tron.publicnode.com/) | ok | 4 | yes | no | yes | not stated | 2 of 2 |
+| `https://tron.api.pocket.network` | [Pocket Network](https://api.pocket.network) | ok | 1 | no | no | yes | not stated | 2 of 2 |
+| `https://tron-mainnet.gateway.tatum.io` | [Tatum](https://chainlist.org/chain/728126428) | ok | 1 | yes | yes | yes | 5 requests a minute | 2 of 2 |
+| `https://api.zan.top/tron-mainnet` | ZAN | ok | 2 | yes | yes | yes | not stated | 2 of 2 |
+| `https://api.tronstack.io` | TronStack | ok | 1 | yes | no | yes | not stated | 2 of 2 |
 
 ### Mainnet, JSON-RPC (`eth_...`)
 
 | Address | Operator | State | Seconds behind | Simulates a USDT transfer | From a browser | Limit without a key | Good checks, 7 days |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `https://api.trongrid.io/jsonrpc` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 3 | yes | yes | 300 Credits a second | 1 of 1 |
-| `https://tron-evm-rpc.publicnode.com` | [PublicNode](https://tron.publicnode.com/) | ok | 0 | yes | yes | not stated | 1 of 1 |
-| `https://tron.api.pocket.network` | [Pocket Network](https://api.pocket.network) | ok | 1 | no | yes | not stated | 1 of 1 |
-| `https://tron-mainnet.gateway.tatum.io/jsonrpc` | [Tatum](https://chainlist.org/chain/728126428) | ok | 2 | yes | yes | 5 requests a minute | 1 of 1 |
-| `https://api.zan.top/tron-mainnet/jsonrpc` | ZAN | ok | 2 | no | yes | not stated | 1 of 1 |
-| `https://tron.drpc.org` | [dRPC](https://drpc.org/chainlist/tron-mainnet-rpc) | number only |  | ? | ? | not stated | 0 of 1 |
-| `https://tron.rpc.sentio.xyz` | [Sentio](https://chainlist.org/chain/728126428) | ok | 3 | no | yes | not stated | 1 of 1 |
-| `https://rpc.ankr.com/tron_jsonrpc` | [Ankr](https://chainlist.org/chain/728126428) | refused |  | ? | ? | not stated | 0 of 1 |
-| `https://lb.routeme.sh/rpc/evm/728126428` | [RouteMe](https://chainlist.org/chain/728126428) | ok | 1 | ? | yes | not stated | 1 of 1 |
+| `https://api.trongrid.io/jsonrpc` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 2 | yes | yes | 300 Credits a second | 2 of 2 |
+| `https://tron-evm-rpc.publicnode.com` | [PublicNode](https://tron.publicnode.com/) | ok | 2 | yes | yes | not stated | 2 of 2 |
+| `https://tron.api.pocket.network` | [Pocket Network](https://api.pocket.network) | ok | 4 | no | yes | not stated | 2 of 2 |
+| `https://tron-mainnet.gateway.tatum.io/jsonrpc` | [Tatum](https://chainlist.org/chain/728126428) | ok | 3 | yes | yes | 5 requests a minute | 2 of 2 |
+| `https://api.zan.top/tron-mainnet/jsonrpc` | ZAN | ok | 3 | no | yes | not stated | 2 of 2 |
+| `https://tron.drpc.org` | [dRPC](https://drpc.org/chainlist/tron-mainnet-rpc) | number only |  | ? | ? | not stated | 0 of 2 |
+| `https://tron.rpc.sentio.xyz` | [Sentio](https://chainlist.org/chain/728126428) | ok | 1 | no | yes | not stated | 2 of 2 |
+| `https://rpc.ankr.com/tron_jsonrpc` | [Ankr](https://chainlist.org/chain/728126428) | refused |  | ? | ? | not stated | 0 of 2 |
+| `https://lb.routeme.sh/rpc/evm/728126428` | [RouteMe](https://chainlist.org/chain/728126428) | ok | 4 | ? | yes | not stated | 2 of 2 |
 
 ### Test networks
 
 | Address | Operator | State | Seconds behind | From a browser | Limit without a key | Good checks, 7 days |
 | --- | --- | --- | --- | --- | --- | --- |
-| `https://nile.trongrid.io` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 3 | yes | not stated | 1 of 1 |
-| `https://nile.trongrid.io/jsonrpc` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 2 | yes | not stated | 1 of 1 |
-| `https://api.nileex.io` | [Nile](https://developers.tron.network/docs/networks) | ok | 3 | yes | not stated | 1 of 1 |
-| `https://api.shasta.trongrid.io` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 2 | yes | not stated | 1 of 1 |
-| `https://api.shasta.trongrid.io/jsonrpc` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 0 | yes | not stated | 1 of 1 |
+| `https://nile.trongrid.io` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 0 | yes | not stated | 2 of 2 |
+| `https://nile.trongrid.io/jsonrpc` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 1 | yes | not stated | 2 of 2 |
+| `https://api.nileex.io` | [Nile](https://developers.tron.network/docs/networks) | ok | 1 | yes | not stated | 2 of 2 |
+| `https://api.shasta.trongrid.io` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 3 | yes | not stated | 2 of 2 |
+| `https://api.shasta.trongrid.io/jsonrpc` | [TronGrid](https://developers.tron.network/docs/networks) | ok | 1 | yes | not stated | 2 of 2 |
 <!-- nodes:end -->
 
 ## What the network charges
