@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-31T00:04:10Z",
+  "energy_price_sun": 100,
+  "energy_price_since": "2025-08-29",
+  "energy_price_history": [
+    {
+      "from": "2018-11-19",
+      "sun": 20
+    },
+    {
+      "from": "2018-12-13",
+      "sun": 10
+    },
+    {
+      "from": "2020-11-24",
+      "sun": 40
+    },
+    {
+      "from": "2021-02-11",
+      "sun": 140
+    },
+    {
+      "from": "2021-10-28",
+      "sun": 280
+    },
+    {
+      "from": "2022-12-04",
+      "sun": 420
+    },
+    {
+      "from": "2024-09-19",
+      "sun": 210
+    },
+    {
+      "from": "2025-08-29",
+      "sun": 100
+    }
+  ],
+  "bandwidth_price_sun": 1000,
+  "usdt_transfer_burn_trx": {
+    "receiver_has_usdt": 6.43,
+    "receiver_has_no_usdt": 13.03
+  },
+  "multisig_fee_trx": 1.0,
+  "permission_update_fee_trx": 100.0,
+  "open_votes": []
+}

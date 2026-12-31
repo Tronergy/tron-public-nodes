@@ -1,0 +1,15 @@
+[
+  {"id": "trongrid", "operator": "TronGrid", "network": "mainnet", "http": "https://api.trongrid.io", "jsonrpc": "https://api.trongrid.io/jsonrpc", "source": "https://developers.tron.network/docs/networks", "limit_without_key": "300 Credits a second", "pause_seconds": 1.5},
+  {"id": "publicnode", "operator": "PublicNode", "network": "mainnet", "http": "https://tron-rpc.publicnode.com", "jsonrpc": "https://tron-evm-rpc.publicnode.com", "source": "https://tron.publicnode.com/", "limit_without_key": null, "pause_seconds": 1.5},
+  {"id": "pocket", "operator": "Pocket Network", "network": "mainnet", "http": "https://tron.api.pocket.network", "jsonrpc": "https://tron.api.pocket.network", "source": "https://api.pocket.network", "limit_without_key": null, "pause_seconds": 1.5},
+  {"id": "tatum", "operator": "Tatum", "network": "mainnet", "http": "https://tron-mainnet.gateway.tatum.io", "jsonrpc": "https://tron-mainnet.gateway.tatum.io/jsonrpc", "source": "https://chainlist.org/chain/728126428", "limit_without_key": "5 requests a minute", "pause_seconds": 13},
+  {"id": "zan", "operator": "ZAN", "network": "mainnet", "http": "https://api.zan.top/tron-mainnet", "jsonrpc": "https://api.zan.top/tron-mainnet/jsonrpc", "source": null, "limit_without_key": null, "pause_seconds": 1.5},
+  {"id": "tronstack", "operator": "TronStack", "network": "mainnet", "http": "https://api.tronstack.io", "jsonrpc": null, "source": null, "limit_without_key": null, "pause_seconds": 1.5},
+  {"id": "drpc", "operator": "dRPC", "network": "mainnet", "http": null, "jsonrpc": "https://tron.drpc.org", "source": "https://drpc.org/chainlist/tron-mainnet-rpc", "limit_without_key": null, "pause_seconds": 1.5},
+  {"id": "sentio", "operator": "Sentio", "network": "mainnet", "http": null, "jsonrpc": "https://tron.rpc.sentio.xyz", "source": "https://chainlist.org/chain/728126428", "limit_without_key": null, "pause_seconds": 1.5},
+  {"id": "ankr", "operator": "Ankr", "network": "mainnet", "http": null, "jsonrpc": "https://rpc.ankr.com/tron_jsonrpc", "source": "https://chainlist.org/chain/728126428", "limit_without_key": null, "pause_seconds": 1.5},
+  {"id": "routeme", "operator": "RouteMe", "network": "mainnet", "http": null, "jsonrpc": "https://lb.routeme.sh/rpc/evm/728126428", "source": "https://chainlist.org/chain/728126428", "limit_without_key": null, "pause_seconds": 13},
+  {"id": "nile-trongrid", "operator": "TronGrid", "network": "nile", "http": "https://nile.trongrid.io", "jsonrpc": "https://nile.trongrid.io/jsonrpc", "source": "https://developers.tron.network/docs/networks", "limit_without_key": null, "pause_seconds": 1.5},
+  {"id": "nile-nileex", "operator": "Nile", "network": "nile", "http": "https://api.nileex.io", "jsonrpc": null, "source": "https://developers.tron.network/docs/networks", "limit_without_key": null, "pause_seconds": 1.5},
+  {"id": "shasta", "operator": "TronGrid", "network": "shasta", "http": "https://api.shasta.trongrid.io", "jsonrpc": "https://api.shasta.trongrid.io/jsonrpc", "source": "https://developers.tron.network/docs/networks", "limit_without_key": null, "pause_seconds": 1.5}
+]
