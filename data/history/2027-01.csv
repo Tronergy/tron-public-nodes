@@ -39,3 +39,23 @@ checked_at,id,api,state,seconds_behind,answer_ms,usdt_simulation
 2027-01-01T11:03:08Z,nile-nileex,http,ok,0,273,
 2027-01-01T11:03:08Z,shasta,http,ok,2,351,
 2027-01-01T11:03:08Z,shasta,jsonrpc,ok,2,362,
+2027-01-01T18:53:10Z,trongrid,http,ok,3,195,True
+2027-01-01T18:53:10Z,trongrid,jsonrpc,ok,0,190,True
+2027-01-01T18:53:10Z,publicnode,http,ok,3,134,True
+2027-01-01T18:53:10Z,publicnode,jsonrpc,ok,3,196,True
+2027-01-01T18:53:10Z,pocket,http,ok,3,679,False
+2027-01-01T18:53:10Z,pocket,jsonrpc,ok,3,717,False
+2027-01-01T18:53:10Z,tatum,http,ok,3,277,True
+2027-01-01T18:53:10Z,tatum,jsonrpc,ok,2,783,True
+2027-01-01T18:53:10Z,zan,http,ok,1,1158,True
+2027-01-01T18:53:10Z,zan,jsonrpc,ok,1,880,False
+2027-01-01T18:53:10Z,tronstack,http,no answer,,,
+2027-01-01T18:53:10Z,drpc,jsonrpc,number only,,,
+2027-01-01T18:53:10Z,sentio,jsonrpc,ok,3,190,False
+2027-01-01T18:53:10Z,ankr,jsonrpc,refused,,,
+2027-01-01T18:53:10Z,routeme,jsonrpc,ok,2,484,
+2027-01-01T18:53:10Z,nile-trongrid,http,ok,2,262,
+2027-01-01T18:53:10Z,nile-trongrid,jsonrpc,ok,3,129,
+2027-01-01T18:53:10Z,nile-nileex,http,ok,1,427,
+2027-01-01T18:53:10Z,shasta,http,ok,2,412,
+2027-01-01T18:53:10Z,shasta,jsonrpc,ok,3,130,
